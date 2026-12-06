@@ -2,16 +2,15 @@ import { ChecksSection } from "@/components/sections/inner/checks";
 import { StorySection } from "@/components/sections/inner/story";
 import { PageCta } from "@/components/ui/page-cta";
 import { PageHeroSplit } from "@/components/ui/page-hero";
-import type { Locale, SiteContent } from "@/content/types";
-
-type DetailContent = SiteContent["detailPages"]["singleHouses"];
+import type { Locale } from "@/content/types";
+import type { PropertyPageContent } from "@/data/property-pages";
 
 export function PropertyDetail({
   locale,
   detail,
 }: {
   locale: Locale;
-  detail: DetailContent;
+  detail: PropertyPageContent;
 }) {
   return (
     <>

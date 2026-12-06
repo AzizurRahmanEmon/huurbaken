@@ -1,4 +1,5 @@
 import type { SiteContent } from "./types";
+import { propertyPath } from "@/data/property-slugs";
 import { site } from "@/data/site";
 
 export const nl: SiteContent = {
@@ -116,22 +117,22 @@ export const nl: SiteContent = {
         {
           title: "Verhuurde appartementen",
           text: "Een appartement in een gebouw met andere eigenaren. We lezen de notulen van de VvE voordat we een bod doen.",
-          href: "/apartment-buildings",
+          href: propertyPath("apartment-buildings"),
         },
         {
           title: "Eengezinswoningen",
           text: "Een woning verhuurd aan één huishouden. De huurovereenkomst gaat ongewijzigd op ons over.",
-          href: "/single-houses",
+          href: propertyPath("single-houses"),
         },
         {
           title: "Appartementencomplexen",
           text: "Een heel gebouw, of uw aandeel daarin. We beoordelen de gedeelde kosten en het geplande onderhoud.",
-          href: "/apartment-buildings",
+          href: propertyPath("apartment-buildings"),
         },
         {
           title: "Meerdere panden en portefeuilles",
           text: "Meerdere adressen in één bod, elk apart gespecificeerd zodat u ze kunt vergelijken.",
-          href: "/portfolios",
+          href: propertyPath("portfolios"),
         },
       ],
       image: {
@@ -475,14 +476,14 @@ export const nl: SiteContent = {
         n: "01",
         title: "Eengezinswoningen",
         text: "Eén huishouden, op een huurovereenkomst die ongewijzigd overgaat. Het meest voorkomende geval, en het eenvoudigst uit te leggen.",
-        href: "/single-houses",
+        href: propertyPath("single-houses"),
         image: { src: "/images/buy-single.jpg", alt: "Een bakstenen stadswoning met een trapgevel" },
       },
       {
         n: "02",
         title: "Appartementencomplexen",
         text: "Een heel gebouw, of een aandeel daarin. De gedeelde beslissingen en het onderhoudsfonds komen eerst.",
-        href: "/apartment-buildings",
+        href: propertyPath("apartment-buildings"),
         image: {
           src: "/images/buy-apartments.jpg",
           alt: "Een bakstenen appartementencomplex uit het midden van de vorige eeuw met balkons",
@@ -492,7 +493,7 @@ export const nl: SiteContent = {
         n: "03",
         title: "Gemengd gebruik",
         text: "Een winkel of kantoor beneden en appartementen boven, elk met een eigen huurovereenkomst en eigen regels.",
-        href: "/mixed-use",
+        href: propertyPath("mixed-use"),
         image: {
           src: "/images/buy-mixed.jpg",
           alt: "Een bakstenen gebouw met een winkelpui beneden en appartementen boven",
@@ -502,7 +503,7 @@ export const nl: SiteContent = {
         n: "04",
         title: "Portefeuilles",
         text: "Meerdere panden, één bod, en elk adres gespecificeerd zodat u ze kunt vergelijken.",
-        href: "/portfolios",
+        href: propertyPath("portfolios"),
         image: { src: "/images/buy-portfolio.jpg", alt: "Een rij bakstenen huizen langs een straat" },
       },
     ],
@@ -513,294 +514,7 @@ export const nl: SiteContent = {
     },
   },
 
-  detailPages: {
-    singleHouses: {
-      meta: {
-        title: "Eengezinswoningen | Huurbaken",
-        description:
-          "Wij kopen eengezinswoningen met huurders erin, rechtstreeks van eigenaren.",
-      },
-      hero: {
-        eyebrow: "Wat wij kopen · Eengezinswoningen",
-        title: "Eengezinswoningen, verkocht met de huurder erbij.",
-        lede: "De meeste woningen die we kopen zijn verhuurd aan één huishouden, op een huurovereenkomst die ongewijzigd overgaat. Dit is waar we naar kijken en wat er gebeurt op de dag van het bezoek.",
-        facts: [
-          { label: "Typisch geval", value: "Eén huishouden, op een bestaande huurovereenkomst" },
-          {
-            label: "Het bezoek",
-            value: "Eén bezoek, vooraf afgestemd met de huurder",
-          },
-          {
-            label: "Het bod",
-            value: "Schriftelijk, met elk bedrag en een geldigheidsdatum",
-          },
-          {
-            label: "Overdracht",
-            value: "Verzorgd door een notaris, met de kosten als aparte post",
-          },
-        ],
-        image: { src: "/images/buy-single.jpg", alt: "Een bakstenen stadswoning met een trapgevel" },
-      },
-      checks: {
-        eyebrow: "Wat we controleren",
-        title: "Vier dingen bepalen het bod.",
-        items: [
-          {
-            title: "Huur en huurovereenkomst",
-            text: "We vergelijken de huidige huur met het gereguleerde maximum voor het pand en lezen de overeenkomst op looptijd, huurherziening en bijzondere clausules. Een huur boven de grens staat als aparte post in het bod, niet verborgen in het totaal.",
-          },
-          {
-            title: "Constructie en dak",
-            text: "Het dak, het kozijn en de fundering bepalen het grootste deel van de reparatiekosten. We bekijken ze van binnen en buiten en noteren de leeftijd van de dakbedekking en eventuele beweging in het metselwerk.",
-          },
-          {
-            title: "Vocht en ventilatie",
-            text: "Vocht is de meest voorkomende reden waarom een reparatiebegroting na het sluiten van de koop verandert. We controleren de muren, ramen, ventilatieroosters en de badkamer, en becijferen wat we zien in plaats van te gokken.",
-          },
-          {
-            title: "Verwarming en energielabel",
-            text: "We leggen de verwarmingsinstallatie, de leeftijd en het energielabel vast. De kosten van een upgrade die nodig is om het pand verhuurbaar te houden, nemen we op als aparte post.",
-          },
-        ],
-      },
-      story: {
-        eyebrow: "Het bezoek en het bod",
-        title: "Wat er op de dag gebeurt.",
-        paragraphs: [
-          "Voor het bezoek spreken we een tijd af die de huurder schikt. We betreden de woning niet zonder hun akkoord en we leggen vooraf uit wat we gaan bekijken.",
-          "Het schriftelijke bod vermeldt de huur, de reparaties die we aantroffen en de kosten van de overdracht, elk op een eigen regel. Het vermeldt wanneer het bod verloopt. Verrast iets uit het bezoek u, vraag ons het toe te lichten voordat u beslist.",
-          "De huurder behoudt de huurovereenkomst. Reparaties blijven naar hetzelfde contactpunt gaan en we spreken met u af hoe de huurder over de verkoop wordt geïnformeerd.",
-        ],
-        image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
-        },
-      },
-      cta: {
-        title: "Stuur het adres. We reageren binnen twee werkdagen.",
-        button: "Vertel ons over uw pand",
-      },
-    },
-    apartmentBuildings: {
-      meta: {
-        title: "Appartementencomplexen | Huurbaken",
-        description:
-          "Wij kopen appartementencomplexen en losse verhuurde appartementen rechtstreeks van eigenaren, met de huurovereenkomsten in stand.",
-      },
-      hero: {
-        eyebrow: "Wat wij kopen · Appartementencomplexen",
-        title: "Hele gebouwen, of één appartement, met de huurovereenkomsten erbij.",
-        lede: "Wij kopen appartementencomplexen en losse verhuurde appartementen van eigenaren. Voordat we een bod doen, lezen we de stukken van de VvE en bekijken we het gedeelde onderhoud.",
-        facts: [
-          {
-            label: "Typisch geval",
-            value: "Een heel gebouw, of één appartement in een gedeeld gebouw",
-          },
-          {
-            label: "Het bezoek",
-            value: "Eén bezoek, inclusief de gedeelde delen waar van toepassing",
-          },
-          {
-            label: "Het bod",
-            value: "Per eenheid gespecificeerd, met de VvE-positie vermeld",
-          },
-          {
-            label: "Overdracht",
-            value: "Verzorgd door een notaris, met overdracht aan de VvE",
-          },
-        ],
-        image: {
-          src: "/images/buy-apartments.jpg",
-          alt: "Een bakstenen appartementencomplex uit het midden van de vorige eeuw met balkons",
-        },
-      },
-      checks: {
-        eyebrow: "Wat we controleren",
-        title: "Vier dingen bepalen het bod.",
-        items: [
-          {
-            title: "De Vereniging van Eigenaren",
-            text: "We lezen de notulen en de begroting van de VvE. Gepland onderhoud, reserves en openstaande besluiten staan als eigen posten in het bod.",
-          },
-          {
-            title: "Gedeeld onderhoud",
-            text: "Het dak, de gevel, de liften en de gemeenschappelijke ruimtes worden apart van de appartementen becijferd. We vermelden welke kosten bij de VvE liggen en welke bij de eigenaar.",
-          },
-          {
-            title: "Huurrol en servicekosten",
-            text: "We vergelijken elke huur met de huurovereenkomst en het gereguleerde maximum, en scheiden de servicekosten van de huur. Elke eenheid staat op een eigen regel.",
-          },
-          {
-            title: "Constructie, liften en brandveiligheid",
-            text: "We leggen de leeftijd van de installaties en de brandveiligheidsmaatregelen vast. Alles wat het gebouw nodig heeft om verhuurbaar te blijven, wordt becijferd en niet als schatting open gelaten.",
-          },
-        ],
-      },
-      story: {
-        eyebrow: "Het bezoek en het bod",
-        title: "Het gebouw als geheel gelezen.",
-        paragraphs: [
-          "We komen één keer langs. We bekijken de gedeelde delen met de stukken van de VvE erbij, en elk appartement met akkoord van de huurder. We betreden geen woning zonder hun toestemming.",
-          "Het bod vermeldt elke eenheid, de huur, de huurvoorwaarden en de reparaties die we aantroffen. VvE-kosten en overdrachtskosten zijn aparte posten, zodat u ziet welk deel van het totaal bij welke beslissing hoort.",
-          "De huurders behouden hun huurovereenkomsten. We spreken met u af hoe en wanneer zij over de verkoop horen, en welk contactpunt zij voor reparaties krijgen.",
-        ],
-        image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
-        },
-      },
-      cta: {
-        title: "Stuur het adres. We reageren binnen twee werkdagen.",
-        button: "Vertel ons over uw pand",
-      },
-    },
-    mixedUse: {
-      meta: {
-        title: "Gemengd gebruik | Huurbaken",
-        description:
-          "Wij kopen panden met gemengd gebruik, met winkels of kantoren beneden en verhuurde appartementen boven, rechtstreeks van eigenaren.",
-      },
-      hero: {
-        eyebrow: "Wat wij kopen · Gemengd gebruik",
-        title: "Een winkel beneden, appartementen boven, als één gebouw gekocht.",
-        lede: "Gemengd gebruik betekent meer dan één soort huurovereenkomst en meer dan één set regels. We kopen het gebouw als geheel en zetten de positie van elk deel in het bod.",
-        facts: [
-          {
-            label: "Typisch geval",
-            value: "Een commerciële begane grond met verhuurde appartementen boven",
-          },
-          {
-            label: "Het bezoek",
-            value: "Eén bezoek, apart afgestemd met elke huurder",
-          },
-          {
-            label: "Het bod",
-            value: "Per eenheid gespecificeerd, met de toegestane bestemming vermeld",
-          },
-          {
-            label: "Overdracht",
-            value: "Verzorgd door een notaris, met controle van elke huurovereenkomst",
-          },
-        ],
-        image: {
-          src: "/images/buy-mixed.jpg",
-          alt: "Een bakstenen gebouw met een winkelpui beneden en appartementen boven",
-        },
-      },
-      checks: {
-        eyebrow: "Wat we controleren",
-        title: "Vier dingen bepalen het bod.",
-        items: [
-          {
-            title: "Bestemming en toegestaan gebruik",
-            text: "We controleren waarvoor het gebouw mag worden gebruikt. Een commerciële eenheid die haar huidige gebruik niet kan voortzetten, is een ander verhaal, en dat staat in het bod.",
-          },
-          {
-            title: "Aparte huurovereenkomsten",
-            text: "Elke overeenkomst wordt op eigen voorwaarden gelezen: de huur, de herzieningsdatum, de opzegtermijn en de rechten die eraan verbonden zijn. Niets wordt over het gebouw gemiddeld.",
-          },
-          {
-            title: "Brandveiligheid en toegang",
-            text: "Een gedeelde entree en een bedrijfskeuken veranderen wat het gebouw nodig heeft. We leggen de brandveiligheidsmaatregelen vast en becijferen elke upgrade als eigen post.",
-          },
-          {
-            title: "Waardering per deel",
-            text: "De commerciële ruimte en de appartementen worden apart gewaardeerd. Het bod toont beide, zodat u ziet hoe het totaal is opgebouwd in plaats van één bedrag te aanvaarden.",
-          },
-        ],
-      },
-      story: {
-        eyebrow: "Het bezoek en het bod",
-        title: "Eén adres, meerdere gesprekken.",
-        paragraphs: [
-          "We stemmen het bezoek apart af met elke huurder. We betreden geen commerciële ruimte of woning zonder akkoord van de huurder en leggen vooraf uit wat we gaan bekijken.",
-          "Het bod scheidt de commerciële ruimte van de appartementen, en elke huurovereenkomst van de constructie van het gebouw. Reparaties, overdrachtskosten en een eventuele bestemmingswijziging staan als eigen posten.",
-          "De bestaande huurovereenkomsten lopen door. We spreken met u af hoe elke huurder over de verkoop hoort, en welk contactpunt na de ondertekening de reparaties overneemt.",
-        ],
-        image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
-        },
-      },
-      cta: {
-        title: "Stuur het adres. We reageren binnen twee werkdagen.",
-        button: "Vertel ons over uw pand",
-      },
-    },
-    portfolios: {
-      meta: {
-        title: "Portefeuilles | Huurbaken",
-        description:
-          "Wij kopen portefeuilles van verhuurd vastgoed, met één bod en elk adres gespecificeerd.",
-      },
-      hero: {
-        eyebrow: "Wat wij kopen · Portefeuilles",
-        title: "Meerdere adressen, één verkoop, elk bedrag gespecificeerd.",
-        lede: "Hebt u meer dan één verhuurd pand, dan kunnen we ze samen kopen. Elk adres behoudt zijn eigen waardering, reparaties en huurpositie binnen het bod.",
-        facts: [
-          {
-            label: "Typisch geval",
-            value: "Twee tot twintig verhuurde panden, in één of meer plaatsen",
-          },
-          {
-            label: "Het bezoek",
-            value: "Eén bezoek per adres, afgestemd met elke huurder",
-          },
-          {
-            label: "Het bod",
-            value: "Eén document, per adres gespecificeerd",
-          },
-          {
-            label: "Overdracht",
-            value: "Verzorgd door een notaris, en gefaseerd mogelijk",
-          },
-        ],
-        image: {
-          src: "/images/buy-portfolio.jpg",
-          alt: "Een rij bakstenen huizen langs een straat",
-        },
-      },
-      checks: {
-        eyebrow: "Wat we controleren",
-        title: "Vier dingen bepalen het bod.",
-        items: [
-          {
-            title: "Eén bod per adres",
-            text: "Elk pand heeft zijn eigen waardering, reparaties en huurpositie. U kunt de portefeuille als geheel accepteren of per adres bespreken zonder te raden welke post waar hoort.",
-          },
-          {
-            title: "Staat binnen de portefeuille",
-            text: "We bezoeken elk adres en becijferen de reparaties per pand. Een goed onderhouden huis draagt in hetzelfde bod niet de reparatierekening van een verwaarloosd pand.",
-          },
-          {
-            title: "Consistentie van de huurovereenkomsten",
-            text: "We vergelijken de overeenkomsten met elkaar en met de wettelijke regels. Verschillen in huur, looptijd en herzieningsdata worden getoond, niet weggepoetst in een gemiddelde.",
-          },
-          {
-            title: "Timing en fasering",
-            text: "Niet elke portefeuille gaat op één dag over. Als een gefaseerde overdracht u beter past, vermeldt het bod de volgorde en de datum per adres.",
-          },
-        ],
-      },
-      story: {
-        eyebrow: "Het bezoek en het bod",
-        title: "De portefeuille, adres voor adres gelezen.",
-        paragraphs: [
-          "We bezoeken elk pand één keer, op een moment dat de huurder schikt. We betreden geen woning zonder hun akkoord en leggen vooraf uit wat we gaan bekijken.",
-          "Het bod komt als één document met een sectie per adres. Huur, reparaties, huurvoorwaarden en overdrachtskosten blijven bij hun pand, zodat het totaal de som is van delen die u kunt controleren.",
-          "Elke huurder behoudt de huurovereenkomst. We spreken met u de volgorde af waarin adressen worden behandeld en hoe elke huurder over de verkoop hoort.",
-        ],
-        image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
-        },
-      },
-      cta: {
-        title: "Stuur het eerste adres. We reageren binnen twee werkdagen.",
-        button: "Vertel ons over uw pand",
-      },
-    },
-  },
+
 
   pricing: {
     meta: {

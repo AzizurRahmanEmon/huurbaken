@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
+import { isPropertySlug } from "@/data/property-slugs";
 import { defaultLocale, isLocale, type Locale } from "@/lib/locales";
 
 function pickLocale(header: string | null): Locale {
@@ -33,9 +34,18 @@ function pickLocale(header: string | null): Locale {
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const firstSegment = pathname.split("/")[1];
+  const [firstSegment, section, slug, ...rest] = pathname
+    .split("/")
+    .filter(Boolean);
 
   if (isLocale(firstSegment)) {
+    if (
+      section === "property" &&
+      (!slug || !isPropertySlug(slug) || rest.length > 0)
+    ) {
+      return NextResponse.rewrite(request.nextUrl, { status: 404 });
+    }
+
     return NextResponse.next();
   }
 
