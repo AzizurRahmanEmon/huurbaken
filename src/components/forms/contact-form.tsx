@@ -200,7 +200,7 @@ export function ContactForm({
   }
 
   return (
-    <form noValidate onSubmit={onSubmit} className="grid gap-8 border border-on-dark-line p-5 sm:gap-9 sm:p-[48px_44px] lg:p-[56px_52px]">
+    <form noValidate onSubmit={onSubmit} className="contact-form grid gap-8 border border-on-dark-line p-5 sm:gap-9 sm:p-[48px_44px] lg:p-[56px_52px]">
       <div className="grid gap-2.5 border-b border-on-dark-line pb-6">
         <p className="font-serif text-[26px] leading-[1.2] text-on-dark">
           {labels.title}

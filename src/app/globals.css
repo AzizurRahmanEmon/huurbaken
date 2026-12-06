@@ -97,6 +97,47 @@
   }
 }
 
+.contact-form input:-webkit-autofill,
+.contact-form textarea:-webkit-autofill {
+  box-shadow: 0 0 0 1000px var(--color-ink) inset;
+  -webkit-text-fill-color: var(--color-on-dark);
+  caret-color: var(--color-on-dark);
+}
+
+.contact-form input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.contact-form input[type="number"]::-webkit-inner-spin-button,
+.contact-form input[type="number"]::-webkit-outer-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.contact-form textarea {
+  scrollbar-color: var(--color-on-dark-faint) var(--color-ink);
+  scrollbar-width: thin;
+}
+
+.contact-form textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+.contact-form textarea::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+
+.contact-form textarea::-webkit-scrollbar-thumb {
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-on-dark-faint);
+}
+
+.contact-form textarea::-webkit-scrollbar-thumb:hover {
+  background: var(--color-on-dark-muted);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
