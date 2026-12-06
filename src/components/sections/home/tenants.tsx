@@ -24,7 +24,7 @@ export function HomeTenants({
               width={1200}
               height={900}
               sizes="(min-width: 1024px) 42vw, 100vw"
-              className="aspect-[4/3] w-full sepia-[0.08] saturate-[1.05] lg:aspect-[4/5]"
+              className="aspect-[4/3] w-full object-cover object-[50%_48%] brightness-[1.04] lg:aspect-[4/5]"
             />
           </figure>
 

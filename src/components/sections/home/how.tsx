@@ -19,7 +19,7 @@ export function HomeHow({ content }: { content: SiteContent["home"]["how"] }) {
               width={1200}
               height={900}
               sizes="(min-width: 1024px) 42vw, 100vw"
-              className="aspect-[4/3] w-full saturate-[1.08] sepia-[0.06] brightness-[1.03] lg:aspect-[4/5]"
+              className="aspect-[4/3] w-full object-cover object-[50%_54%] brightness-[1.03] lg:aspect-[4/5]"
             />
           </figure>
 

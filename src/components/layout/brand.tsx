@@ -1,6 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 
-import { BrandMark } from "@/components/ui/brand-mark";
 import type { Locale } from "@/content/types";
 
 export function Brand({
@@ -18,11 +18,16 @@ export function Brand({
       aria-label={label}
       className={
         className ??
-        "flex min-w-0 items-center gap-3 font-serif text-xl font-medium no-underline transition-colors duration-200 hover:text-brick focus-visible:text-brick"
+        "flex min-w-0 items-center no-underline transition-opacity duration-200 hover:opacity-80 focus-visible:opacity-80"
       }
     >
-      <BrandMark />
-      <span>Huurbaken</span>
+      <Image
+        src="/huurbaken-logo.svg"
+        alt=""
+        width={220}
+        height={44}
+        className="h-8 w-auto"
+      />
     </Link>
   );
 }

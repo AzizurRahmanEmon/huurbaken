@@ -1,8 +1,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import Image from "next/image";
+
 import { CtaLink } from "@/components/layout/cta-link";
-import { BrandMark } from "@/components/ui/brand-mark";
 import { Container } from "@/components/ui/container";
 import { addressLines, site } from "@/data/site";
 import type { Locale, SiteContent } from "@/content/types";
@@ -52,10 +53,13 @@ export function Footer({
     <footer className="bg-brick-deep pt-16 text-paper">
       <Container className="grid gap-12 border-b border-paper/22 pb-12 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] md:gap-20">
         <div className="min-w-0">
-          <BrandMark tone="footer" className="h-auto w-10" />
-          <p className="mt-[22px] font-serif text-[clamp(40px,6vw,64px)] font-medium leading-none tracking-[-0.02em]">
-            {footer.title}
-          </p>
+          <Image
+            src="/huurbaken-logo.svg"
+            alt="Huurbaken"
+            width={220}
+            height={44}
+            className="h-10 w-auto brightness-0 invert"
+          />
           <p className="mt-[18px] max-w-[22em] text-paper/82">{footer.sub}</p>
           <CtaLink locale={locale} label={footer.cta} variant="footer" />
         </div>

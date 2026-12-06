@@ -65,7 +65,7 @@ export function PageHeroSplit({
             width={960}
             height={1200}
             sizes="(min-width: 1024px) 40vw, 100vw"
-            className="aspect-[4/3] w-full lg:aspect-[4/5]"
+            className="aspect-[4/3] w-full object-cover object-center lg:aspect-[4/5]"
           />
         </figure>
       </Reveal>

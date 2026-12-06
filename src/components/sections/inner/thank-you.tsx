@@ -1,6 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
 
-import { BrandMark } from "@/components/ui/brand-mark";
 import { Container } from "@/components/ui/container";
 import { PageTitle } from "@/components/ui/typography";
 import { Timeline } from "@/components/ui/timeline";
@@ -26,7 +26,13 @@ export function ThankYou({
     <section className="pb-[104px] pt-14">
       <Reveal className="w-full" animateOnLoad>
         <Container>
-          <BrandMark className="w-11" />
+          <Image
+            src="/huurbaken-logo.svg"
+            alt="Huurbaken"
+            width={220}
+            height={44}
+            className="h-10 w-auto"
+          />
           <PageTitle className="mt-7 max-w-[13em]">{title}</PageTitle>
           <Lede className="mt-[22px]">{lede}</Lede>
 

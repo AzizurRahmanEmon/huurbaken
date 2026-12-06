@@ -49,13 +49,13 @@ export const nl: SiteContent = {
 
   home: {
     meta: {
-      title: "Huurbaken | Verkoop uw verhuurde woning. Uw huurders houden hun thuis.",
+      title: "Huurbaken | Verkoop uw verhuurde woning terwijl uw huurders blijven wonen.",
       description:
         "Huurbaken koopt verhuurde woningen en appartementencomplexen rechtstreeks van eigenaren in Nederland. Geen bezichtigingen, geen makelaar en de huurovereenkomst loopt door. Fictief testbedrijf.",
     },
     hero: {
       eyebrow: "Voor eigenaren van verhuurd vastgoed in Nederland",
-      title: "Verkoop uw verhuurde woning. Uw huurders houden hun thuis.",
+      title: "Verkoop uw verhuurde woning terwijl uw huurders kunnen blijven wonen.",
       lede: "Huurbaken koopt verhuurde woningen en appartementencomplexen rechtstreeks van eigenaren. Geen bezichtigingen, geen makelaar en geen zoektocht naar een nieuwe koper. De huurovereenkomst loopt door en we beoordelen elk pand op zijn eigen merites.",
       trust: ["Directe koper", "Geen makelaarskosten", "Geen verplichting om te verkopen"],
       hint: "We reageren binnen twee werkdagen.",
@@ -67,7 +67,7 @@ export const nl: SiteContent = {
     },
     why: {
       eyebrow: "Waarom eigenaren aan ons verkopen",
-      title: "Direct verkopen verandert wat u zelf regelt.",
+      title: "Wat verandert er als u rechtstreeks verkoopt?",
       lede: "Met een makelaar regelt u bezichtigingen, onderhandelingen en de zoektocht naar een koper. Bij ons is de verkoop één gesprek met één persoon.",
       items: [
         {
@@ -90,7 +90,7 @@ export const nl: SiteContent = {
     },
     how: {
       eyebrow: "Hoe het werkt",
-      title: "Drie stappen, en bij elke stap een keuze.",
+      title: "De verkoop begint met uw gegevens en eindigt met een bod.",
       steps: [
         {
           title: "Deel het pand",
@@ -106,18 +106,18 @@ export const nl: SiteContent = {
         },
       ],
       image: {
-        src: "/images/step-2-inspection.jpg",
-        alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
+        src: "/images/step-1-desk.jpg",
+        alt: "Een notitieboek en plattegrond naast een telefoon en koffie",
       },
     },
     buy: {
       eyebrow: "Wat wij kopen",
-      title: "Losse appartementen, woningen en hele panden.",
+      title: "We kopen vier soorten verhuurd vastgoed.",
       items: [
         {
-          title: "Verhuurde appartementen",
-          text: "Een appartement in een gebouw met andere eigenaren. We lezen de notulen van de VvE voordat we een bod doen.",
-          href: propertyPath("apartment-buildings"),
+          title: "Panden met gemengd gebruik",
+          text: "Een winkel of kantoor beneden, met verhuurde appartementen erboven. We beoordelen elk deel en de huurovereenkomst apart.",
+          href: propertyPath("mixed-use"),
         },
         {
           title: "Eengezinswoningen",
@@ -163,13 +163,13 @@ export const nl: SiteContent = {
         },
       ],
       image: {
-        src: "/images/owner-tenant-interior.jpg",
-        alt: "Een bewoonde woonkamer met een fauteuil naast een raam",
+        src: "/images/step-3-keys.jpg",
+        alt: "Twee mensen geven sleutels aan elkaar boven een ondertekend document",
       },
     },
     offer: {
       eyebrow: "Hoe wij prijzen",
-      title: "Een duidelijk bod. Niets verborgen.",
+      title: "We leggen elk bedrag in het bod uit.",
       lede: "Elk bod bestaat uit dezelfde vier onderdelen. Elk onderdeel wordt schriftelijk toegelicht, zodat u het bedrag zelf kunt controleren of aan uw eigen adviseur kunt voorleggen.",
       items: [
         {
@@ -398,7 +398,7 @@ export const nl: SiteContent = {
     },
     hero: {
       eyebrow: "Hoe het werkt",
-      title: "Drie fasen, en bij elke fase een keuze.",
+      title: "Dit gebeurt er vanaf het eerste bericht tot de ondertekening.",
       lede: "Niets gaat naar de volgende fase voordat u akkoord bent. Elke fase hieronder laat zien wat wij doen en wat u beslist.",
     },
     stages: {
@@ -468,7 +468,7 @@ export const nl: SiteContent = {
     },
     hero: {
       eyebrow: "Wat wij kopen",
-      title: "Van één verhuurd appartement tot een hele straat.",
+      title: "Wij kopen verhuurde woningen, gebouwen en vastgoedportefeuilles.",
       lede: "Wij kopen verhuurd vastgoed in Nederland van eigenaren. Kies het type dat het beste bij u past en lees waar we naar kijken.",
     },
     cards: [
@@ -596,8 +596,8 @@ export const nl: SiteContent = {
       title: "De huurder houdt de woning en de huurovereenkomst.",
       lede: "In Nederland neemt een koper van een verhuurd pand de bestaande huurovereenkomst over. De huur, de looptijd en de rechten van de huurder blijven zoals ze waren. We bevestigen de huurpositie schriftelijk voordat u tekent.",
       image: {
-        src: "/images/owner-tenant-interior.jpg",
-        alt: "Een bewoonde woonkamer met een fauteuil naast een raam",
+        src: "/images/buy-portfolio.jpg",
+        alt: "Een woonstraat met bakstenen huizen en bomen",
       },
     },
     stages: {

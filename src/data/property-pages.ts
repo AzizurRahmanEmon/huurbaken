@@ -86,8 +86,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "The tenant keeps the lease. Repairs continue to go to the same contact, and we agree with you how the tenant is told about the sale.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "A person seen from behind looking at a brick facade",
+          src: "/images/testimonial-front-door.jpg",
+          alt: "A close view of a dark green front door with a brass letterbox",
         },
       },
       cta: {
@@ -159,8 +159,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "The tenants keep their leases. We agree with you how and when they hear about the sale, and which contact they receive for repairs.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "A person seen from behind looking at a brick facade",
+          src: "/images/street-dusk.jpg",
+          alt: "A row of canal-side buildings with lit windows at dusk",
         },
       },
       cta: {
@@ -232,8 +232,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "The existing leases continue. We agree with you how each tenant hears about the sale, and which contact takes over repairs after the signing.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "A person seen from behind looking at a brick facade",
+          src: "/images/advisor-phone.jpg",
+          alt: "A telephone and notepad on a desk",
         },
       },
       cta: {
@@ -305,8 +305,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "Every tenant keeps their lease. We agree with you the order in which addresses are handled and how each tenant hears about the sale.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "A person seen from behind looking at a brick facade",
+          src: "/images/step-1-desk.jpg",
+          alt: "A floor plan and notebook beside a phone and coffee",
         },
       },
       cta: {
@@ -374,8 +374,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "De huurder behoudt de huurovereenkomst. Reparaties blijven naar hetzelfde contactpunt gaan en we spreken met u af hoe de huurder over de verkoop wordt geïnformeerd.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
+          src: "/images/testimonial-front-door.jpg",
+          alt: "Een donkergroene voordeur met een koperen brievenbus van dichtbij",
         },
       },
       cta: {
@@ -447,8 +447,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "De huurders behouden hun huurovereenkomsten. We spreken met u af hoe en wanneer zij over de verkoop horen, en welk contactpunt zij voor reparaties krijgen.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
+          src: "/images/street-dusk.jpg",
+          alt: "Een rij grachtenpanden met verlichte ramen bij schemering",
         },
       },
       cta: {
@@ -520,8 +520,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "De bestaande huurovereenkomsten lopen door. We spreken met u af hoe elke huurder over de verkoop hoort, en welk contactpunt na de ondertekening de reparaties overneemt.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
+          src: "/images/advisor-phone.jpg",
+          alt: "Een telefoon en notitieblok op een bureau",
         },
       },
       cta: {
@@ -593,8 +593,8 @@ export const propertyPages: Record<Locale, Record<PropertySlug, PropertyPageCont
           "Elke huurder behoudt de huurovereenkomst. We spreken met u de volgorde af waarin adressen worden behandeld en hoe elke huurder over de verkoop hoort.",
         ],
         image: {
-          src: "/images/step-2-inspection.jpg",
-          alt: "Een persoon op de rug gezien die naar een bakstenen gevel kijkt",
+          src: "/images/step-1-desk.jpg",
+          alt: "Een plattegrond en notitieboek naast een telefoon en koffie",
         },
       },
       cta: {

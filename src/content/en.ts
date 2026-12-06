@@ -50,13 +50,13 @@ export const en = {
   home: {
     meta: {
       title:
-        'Huurbaken | Sell your rented property. Your tenants keep their home.',
+        'Huurbaken | Sell your rented property while your tenants stay.',
       description:
         'Huurbaken buys rented houses and apartment buildings directly from their owners in the Netherlands. No viewings, no agent, and the tenancy continues. Fictional test company.',
     },
     hero: {
       eyebrow: 'For owners of rented property in the Netherlands',
-      title: 'Sell your rented property. Your tenants keep their home.',
+      title: 'Sell your rented property while your tenants stay in their homes.',
       lede: 'Huurbaken buys rented houses and apartment buildings directly from their owners. No viewings, no agent, and no search for a new buyer. The tenancy continues, and we assess every property on its own terms.',
       trust: ['Direct buyer', 'No agent fee', 'No obligation to sell'],
       hint: 'We reply within two working days.',
@@ -68,7 +68,7 @@ export const en = {
     },
     why: {
       eyebrow: 'Why owners sell to us',
-      title: 'Selling directly changes what you handle.',
+      title: 'What changes when you sell directly?',
       lede: 'With an agent, you manage viewings, negotiation and the search for a buyer. With us, the sale is one conversation with one person.',
       items: [
         {
@@ -91,7 +91,7 @@ export const en = {
     },
     how: {
       eyebrow: 'How it works',
-      title: 'Three steps, and a decision at each one.',
+      title: 'The sale starts with your details and ends with an offer.',
       steps: [
         {
           title: 'Share the property',
@@ -107,18 +107,18 @@ export const en = {
         },
       ],
       image: {
-        src: '/images/step-2-inspection.jpg',
-        alt: 'A person seen from behind looking at a brick facade',
+        src: '/images/step-1-desk.jpg',
+        alt: 'A notebook and floor plan beside a phone and coffee',
       },
     },
     buy: {
       eyebrow: 'What we buy',
-      title: 'Individual flats, houses and whole buildings.',
+      title: 'We buy four types of rented property.',
       items: [
         {
-          title: 'Individual rented apartments',
-          text: 'A flat in a building shared with other owners. We read the owners’ association minutes before we make an offer.',
-          href: propertyPath('apartment-buildings'),
+          title: 'Mixed-use properties',
+          text: 'A shop or office below, with rented flats above. We assess each part and its lease separately.',
+          href: propertyPath('mixed-use'),
         },
         {
           title: 'Single-family rental homes',
@@ -164,13 +164,13 @@ export const en = {
         },
       ],
       image: {
-        src: '/images/owner-tenant-interior.jpg',
-        alt: 'A lived-in living room with an armchair beside a window',
+        src: '/images/step-3-keys.jpg',
+        alt: 'Two people exchange keys above a signed document',
       },
     },
     offer: {
       eyebrow: 'How we price',
-      title: 'A clear offer. Nothing hidden.',
+      title: 'We explain every figure in the offer.',
       lede: 'Every offer is built from the same four parts. Each part is explained in writing, so you can check the figure yourself or take it to your own adviser.',
       items: [
         {
@@ -400,7 +400,7 @@ export const en = {
     },
     hero: {
       eyebrow: 'How it works',
-      title: 'Three stages, and a decision at each one.',
+      title: 'Here is what happens from first contact to signing.',
       lede: 'Nothing moves to the next stage until you have agreed to it. Each stage below shows what we do, and what is yours to decide.',
     },
     stages: {
@@ -471,7 +471,7 @@ export const en = {
     },
     hero: {
       eyebrow: 'What we buy',
-      title: 'From one let flat to a whole street.',
+      title: 'We buy rented homes, buildings and property portfolios.',
       lede: 'We buy rented property in the Netherlands from its owners. Choose the type closest to yours, and read what we look at for it.',
     },
     cards: [
@@ -603,8 +603,8 @@ export const en = {
       title: 'The tenant keeps the home and the lease.',
       lede: 'In the Netherlands, a buyer of a let property takes over the existing tenancy. The rent, the term and the tenant’s rights continue as they were. We confirm the tenancy position in writing before you sign.',
       image: {
-        src: '/images/owner-tenant-interior.jpg',
-        alt: 'A lived-in living room with an armchair beside a window',
+        src: '/images/buy-portfolio.jpg',
+        alt: 'A residential street lined with brick houses and trees',
       },
     },
     stages: {

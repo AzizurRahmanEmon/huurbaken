@@ -1,4 +1,4 @@
-import { BrandMark } from "@/components/ui/brand-mark";
+import Image from "next/image";
 
 export default function Loading() {
   return (
@@ -9,10 +9,13 @@ export default function Loading() {
       className="grid min-h-[65svh] place-items-center px-5"
     >
       <div className="flex flex-col items-center gap-5">
-        <div className="flex items-center gap-3 font-serif text-2xl font-medium text-ink">
-          <BrandMark />
-          <span>Huurbaken</span>
-        </div>
+        <Image
+          src="/huurbaken-logo.svg"
+          alt=""
+          width={220}
+          height={44}
+          className="h-10 w-auto"
+        />
         <span
           aria-hidden="true"
           className="size-8 animate-spin rounded-full border-2 border-line border-t-brick motion-reduce:animate-none"
