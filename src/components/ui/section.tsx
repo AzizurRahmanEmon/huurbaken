@@ -1,13 +1,22 @@
 import type { ComponentPropsWithoutRef } from "react";
 
+import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
 
 type SectionProps = ComponentPropsWithoutRef<"section"> & {
   dark?: boolean;
   ruleTop?: boolean;
+  reveal?: boolean;
 };
 
-export function Section({ className, dark, ruleTop, ...props }: SectionProps) {
+export function Section({
+  className,
+  dark,
+  ruleTop,
+  reveal = true,
+  children,
+  ...props
+}: SectionProps) {
   return (
     <section
       className={cn(
@@ -17,6 +26,8 @@ export function Section({ className, dark, ruleTop, ...props }: SectionProps) {
         className,
       )}
       {...props}
-    />
+    >
+      {reveal ? <Reveal className="w-full">{children}</Reveal> : children}
+    </section>
   );
 }

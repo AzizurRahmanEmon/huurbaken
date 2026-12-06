@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
 
 export function PairLists({
@@ -10,7 +11,11 @@ export function PairLists({
   className?: string;
 }) {
   return (
-    <div className={cn("mt-11 grid gap-9 sm:grid-cols-2 sm:gap-12", className)}>
+    <Reveal
+      as="div"
+      stagger
+      className={cn("mt-11 grid gap-9 sm:grid-cols-2 sm:gap-12", className)}
+    >
       {pairs.map((pair) => (
         <div key={pair.title}>
           <h3
@@ -36,6 +41,6 @@ export function PairLists({
           </ul>
         </div>
       ))}
-    </div>
+    </Reveal>
   );
 }

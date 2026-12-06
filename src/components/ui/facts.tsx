@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
 
 export function Facts({
@@ -10,7 +11,7 @@ export function Facts({
   className?: string;
 }) {
   return (
-    <dl className={cn("mt-8", className)}>
+    <Reveal as="dl" stagger className={cn("mt-8", className)}>
       {items.map((item) => (
         <div
           key={item.label}
@@ -20,7 +21,7 @@ export function Facts({
           <dd className="font-serif text-xl leading-[1.3]">{item.value}</dd>
         </div>
       ))}
-    </dl>
+    </Reveal>
   );
 }
 
@@ -34,7 +35,7 @@ export function ContactFacts({
   className?: string;
 }) {
   return (
-    <dl className={cn("mt-10", className)}>
+    <Reveal as="dl" stagger className={cn("mt-10", className)}>
       {items.map((item) => (
         <div
           key={item.label}
@@ -52,7 +53,7 @@ export function ContactFacts({
             {item.href ? (
               <a
                 href={item.href}
-                className="underline underline-offset-4 transition-colors hover:text-brick-soft"
+                className="underline underline-offset-4 transition-colors hover:text-brick-soft focus-visible:text-brick-soft"
               >
                 {item.value}
               </a>
@@ -62,7 +63,7 @@ export function ContactFacts({
           </dd>
         </div>
       ))}
-    </dl>
+    </Reveal>
   );
 }
 
@@ -74,7 +75,7 @@ export function Rows({
   className?: string;
 }) {
   return (
-    <dl className={cn("mt-9", className)}>
+    <Reveal as="dl" stagger className={cn("mt-9", className)}>
       {rows.map((row) => (
         <div
           key={row.dt}
@@ -84,6 +85,6 @@ export function Rows({
           <dd className="font-serif text-[clamp(20px,2.2vw,22px)] leading-[1.3]">{row.dd}</dd>
         </div>
       ))}
-    </dl>
+    </Reveal>
   );
 }

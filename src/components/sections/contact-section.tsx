@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { Lede } from "@/components/ui/typography";
 import { Split } from "@/components/ui/split";
+import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
 import type { Locale, SiteContent } from "@/content/types";
 
@@ -34,41 +35,43 @@ export function ContactSection({
       )}
     >
       <Container>
-        <Split variant="contact">
-          <div>
-            <Eyebrow dark>{content.eyebrow}</Eyebrow>
-            {page ? (
-              <h1
-                id="contact-title"
-                className="mt-[18px] max-w-[15em] text-balance font-serif text-[clamp(32px,4.2vw,46px)] font-medium leading-[1.08] tracking-[-0.02em]"
-              >
-                {content.title}
-              </h1>
-            ) : (
-              <h2
-                id="contact-title"
-                className="mt-[18px] max-w-[15em] text-balance font-serif text-[clamp(32px,4.2vw,46px)] font-medium leading-[1.08] tracking-[-0.02em]"
-              >
-                {content.title}
-              </h2>
-            )}
-            <Lede dark className="mt-[22px]">
-              {content.lede}
-            </Lede>
+        <Reveal className="w-full">
+          <Split variant="contact">
+            <div>
+              <Eyebrow dark>{content.eyebrow}</Eyebrow>
+              {page ? (
+                <h1
+                  id="contact-title"
+                  className="mt-[18px] max-w-[15em] text-balance font-serif text-[clamp(32px,4.2vw,46px)] font-medium leading-[1.08] tracking-[-0.02em]"
+                >
+                  {content.title}
+                </h1>
+              ) : (
+                <h2
+                  id="contact-title"
+                  className="mt-[18px] max-w-[15em] text-balance font-serif text-[clamp(32px,4.2vw,46px)] font-medium leading-[1.08] tracking-[-0.02em]"
+                >
+                  {content.title}
+                </h2>
+              )}
+              <Lede dark className="mt-[22px]">
+                {content.lede}
+              </Lede>
 
-            <ContactFacts
-              items={content.facts}
-              testLabel={testLabel}
-              className="mt-10"
+              <ContactFacts
+                items={content.facts}
+                testLabel={testLabel}
+                className="mt-10"
+              />
+            </div>
+
+            <ContactForm
+              locale={locale}
+              labels={content.form}
+              optionalLabel={optionalLabel}
             />
-          </div>
-
-          <ContactForm
-            locale={locale}
-            labels={content.form}
-            optionalLabel={optionalLabel}
-          />
-        </Split>
+          </Split>
+        </Reveal>
       </Container>
     </section>
   );

@@ -21,7 +21,7 @@ export function MenuButton({
       aria-controls="mobile-panel"
       aria-label={open ? closeLabel : openLabel}
       onClick={toggle}
-      className="relative -mr-2.5 h-11 w-11 text-ink xl:hidden"
+      className="relative -mr-2.5 h-11 w-11 text-ink transition-colors duration-200 hover:text-brick focus-visible:text-brick xl:hidden"
     >
       <span
         aria-hidden="true"

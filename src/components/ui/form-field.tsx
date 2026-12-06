@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 export const fieldControlClass =
-  "w-full min-h-[52px] appearance-none rounded-none border-x-0 border-t-0 border-b border-b-paper/40 bg-transparent py-3.5 text-[17px] text-on-dark placeholder:text-paper/40 focus:border-b-brick-soft focus:outline-none";
+  "w-full min-h-[52px] appearance-none rounded-none border-x-0 border-t-0 border-b border-b-paper/40 bg-transparent py-3.5 text-[17px] text-on-dark placeholder:text-paper/40 transition-colors duration-200 focus:border-b-brick-soft focus:outline-none focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-offset-2 focus-visible:outline-brick-soft";
 
 export const fieldErrorClass = "text-sm text-brick-soft";
 

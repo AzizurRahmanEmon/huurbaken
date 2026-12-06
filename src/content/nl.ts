@@ -57,9 +57,6 @@ export const nl: SiteContent = {
       title: "Verkoop uw verhuurde woning. Uw huurders houden hun thuis.",
       lede: "Huurbaken koopt verhuurde woningen en appartementencomplexen rechtstreeks van eigenaren. Geen bezichtigingen, geen makelaar en geen zoektocht naar een nieuwe koper. De huurovereenkomst loopt door en we beoordelen elk pand op zijn eigen merites.",
       trust: ["Directe koper", "Geen makelaarskosten", "Geen verplichting om te verkopen"],
-      formLabel: "Waar staat het pand?",
-      placeholder: "Straat, nummer, plaats",
-      error: "Vul het adres van het pand in om verder te gaan.",
       hint: "We reageren binnen twee werkdagen.",
       cta: "Vertel ons over uw pand",
       image: {

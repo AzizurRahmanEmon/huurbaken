@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Section } from "@/components/ui/section";
 import { Split } from "@/components/ui/split";
+import { Reveal } from "@/components/ui/reveal";
 import { localizedHref } from "@/lib/locale";
 import type { Locale, SiteContent } from "@/content/types";
 
@@ -38,7 +39,7 @@ export function HomeBuy({
               dark
             />
 
-            <ul className="mt-14">
+            <Reveal as="ul" stagger className="mt-14">
               {content.items.map((item) => (
                 <li
                   key={item.title}
@@ -47,7 +48,7 @@ export function HomeBuy({
                   <h3 className="font-serif text-[clamp(24px,2.6vw,32px)] font-medium leading-[1.15]">
                     <Link
                       href={localizedHref(locale, item.href)}
-                      className="text-inherit transition-colors duration-300 hover:text-brick-soft hover:underline hover:decoration-[1px] hover:underline-offset-[6px]"
+                      className="text-inherit transition-colors duration-300 hover:text-brick-soft hover:underline hover:decoration-[1px] hover:underline-offset-[6px] focus-visible:text-brick-soft focus-visible:underline focus-visible:decoration-[1px] focus-visible:underline-offset-[6px]"
                     >
                       {item.title}
                     </Link>
@@ -55,7 +56,7 @@ export function HomeBuy({
                   <p className="max-w-[32em] text-on-dark-muted">{item.text}</p>
                 </li>
               ))}
-            </ul>
+            </Reveal>
           </div>
         </Split>
       </Container>

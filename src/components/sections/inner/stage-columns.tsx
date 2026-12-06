@@ -1,6 +1,7 @@
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Section } from "@/components/ui/section";
+import { Reveal } from "@/components/ui/reveal";
 
 export function StageColumns({
   eyebrow,
@@ -15,7 +16,7 @@ export function StageColumns({
     <Section ruleTop>
       <Container>
         <SectionHeading eyebrow={eyebrow} title={title} />
-        <div className="grid gap-9 min-[900px]:grid-cols-3 min-[900px]:gap-12">
+        <Reveal as="div" stagger className="grid gap-9 min-[900px]:grid-cols-3 min-[900px]:gap-12">
           {items.map((item) => (
             <article key={item.when} className="border-t border-ink pt-6">
               <p className="text-xs uppercase tracking-[0.16em] text-brick">
@@ -27,7 +28,7 @@ export function StageColumns({
               <p className="mt-3.5 max-w-[28em] text-muted">{item.text}</p>
             </article>
           ))}
-        </div>
+        </Reveal>
       </Container>
     </Section>
   );

@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/ui/reveal";
 
 export function CheckGrid({
   items,
@@ -8,7 +9,11 @@ export function CheckGrid({
   className?: string;
 }) {
   return (
-    <div className={cn("grid border-t border-ink lg:grid-cols-2 lg:gap-x-[72px]", className)}>
+    <Reveal
+      as="div"
+      stagger
+      className={cn("grid border-t border-ink lg:grid-cols-2 lg:gap-x-[72px]", className)}
+    >
       {items.map((item, index) => (
         <article
           key={item.title}
@@ -23,6 +28,6 @@ export function CheckGrid({
           <p className="mt-3 max-w-[34em] text-muted">{item.text}</p>
         </article>
       ))}
-    </div>
+    </Reveal>
   );
 }

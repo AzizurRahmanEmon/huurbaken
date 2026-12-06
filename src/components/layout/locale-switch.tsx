@@ -26,7 +26,7 @@ export function LocaleSwitch({
         lang="en"
         aria-current={locale === "en" ? "true" : undefined}
         className={cn(
-          "transition-colors hover:text-ink",
+          "transition-colors hover:text-ink focus-visible:text-ink",
           locale === "en" && "font-semibold text-ink",
         )}
       >
@@ -39,7 +39,7 @@ export function LocaleSwitch({
         lang="nl"
         aria-current={locale === "nl" ? "true" : undefined}
         className={cn(
-          "transition-colors hover:text-ink",
+          "transition-colors hover:text-ink focus-visible:text-ink",
           locale === "nl" && "font-semibold text-ink",
         )}
       >

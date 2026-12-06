@@ -36,8 +36,8 @@ export function NavLinks({
             onClick={variant === "mobile" ? closeMobile : undefined}
             className={cn(
               variant === "desktop"
-                ? "border-b border-transparent py-1 transition-colors hover:border-brick hover:text-brick"
-                : "flex min-h-[60px] items-center justify-between border-b border-line font-serif text-[26px] no-underline",
+                ? "border-b border-transparent py-1 transition-colors hover:border-brick hover:text-brick focus-visible:border-brick focus-visible:text-brick"
+                : "flex min-h-[60px] items-center justify-between border-b border-line font-serif text-[26px] no-underline transition-colors duration-200 hover:text-brick focus-visible:text-brick",
             )}
           >
             {item.label}

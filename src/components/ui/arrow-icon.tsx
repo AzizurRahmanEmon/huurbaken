@@ -7,7 +7,7 @@ export function ArrowIcon({ className }: { className?: string }) {
       aria-hidden="true"
       focusable="false"
       className={cn(
-        "h-4 w-4 shrink-0 transition-transform duration-500 ease-soft group-hover:translate-x-1",
+        "h-4 w-4 shrink-0 transition-transform duration-500 ease-soft group-hover:translate-x-1 group-focus-visible:translate-x-1 motion-reduce:group-hover:translate-x-0 motion-reduce:group-focus-visible:translate-x-0",
         className,
       )}
     >

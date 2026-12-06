@@ -39,7 +39,7 @@ export function PageCard({
             width={960}
             height={720}
             sizes="(min-width: 768px) 50vw, 100vw"
-            className="aspect-[4/3] w-full transition-transform duration-1000 ease-soft group-hover:scale-[1.03]"
+            className="aspect-[4/3] w-full transition-transform duration-1000 ease-soft group-hover:scale-[1.03] group-focus-visible:scale-[1.03] motion-reduce:group-hover:scale-100 motion-reduce:group-focus-visible:scale-100"
           />
         </span>
       ) : null}
@@ -49,7 +49,7 @@ export function PageCard({
       <Heading
         className={cn(
           "mt-2.5 font-serif text-[clamp(26px,3vw,34px)] font-medium leading-[1.12] transition-colors duration-300",
-          href && "group-hover:text-brick",
+          href && "group-hover:text-brick group-focus-visible:text-brick",
         )}
       >
         {title}

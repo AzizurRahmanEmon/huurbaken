@@ -56,9 +56,6 @@ export const en = {
       title: "Sell your rented property. Your tenants keep their home.",
       lede: "Huurbaken buys rented houses and apartment buildings directly from their owners. No viewings, no agent, and no search for a new buyer. The tenancy continues, and we assess every property on its own terms.",
       trust: ["Direct buyer", "No agent fee", "No obligation to sell"],
-      formLabel: "Where is the property?",
-      placeholder: "Street, number, city",
-      error: "Enter the address of the property to continue.",
       hint: "We reply within two working days.",
       cta: "Tell us about your property",
       image: {

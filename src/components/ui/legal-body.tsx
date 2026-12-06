@@ -1,3 +1,5 @@
+import { Reveal } from "@/components/ui/reveal";
+
 export function LegalBody({
   sections,
 }: {
@@ -6,7 +8,9 @@ export function LegalBody({
   return (
     <div>
       {sections.map((section) => (
-        <section
+        <Reveal
+          as="section"
+          stagger
           key={section.id}
           id={section.id}
           className="scroll-mt-[calc(72px+32px)] border-t border-line-strong py-9 first:border-t-0 first:pt-0"
@@ -19,7 +23,7 @@ export function LegalBody({
               {paragraph}
             </p>
           ))}
-        </section>
+        </Reveal>
       ))}
     </div>
   );

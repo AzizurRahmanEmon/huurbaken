@@ -138,6 +138,96 @@
   background: var(--color-on-dark-muted);
 }
 
+.reveal[data-reveal-state="hidden"] {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(var(--reveal-x), var(--reveal-y), 0);
+  transition:
+    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay);
+}
+
+.reveal[data-reveal-state="visible"] {
+  opacity: 1;
+  visibility: visible;
+  transform: translate3d(0, 0, 0);
+  transition:
+    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="hidden"] > *,
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > * {
+  transition:
+    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="hidden"] > * {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(var(--reveal-x), var(--reveal-y), 0);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > * {
+  opacity: 1;
+  visibility: visible;
+  transform: translate3d(0, 0, 0);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > :nth-child(1) {
+  transition-delay: calc(var(--reveal-delay) + 0ms);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > :nth-child(2) {
+  transition-delay: calc(var(--reveal-delay) + 70ms);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > :nth-child(3) {
+  transition-delay: calc(var(--reveal-delay) + 140ms);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > :nth-child(4) {
+  transition-delay: calc(var(--reveal-delay) + 210ms);
+}
+
+.reveal[data-reveal-stagger="true"][data-reveal-state="visible"] > :nth-child(n + 5) {
+  transition-delay: calc(var(--reveal-delay) + 280ms);
+}
+
+.reveal[data-reveal-on-load="true"] {
+  animation: reveal-intro 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--reveal-delay);
+}
+
+.hero-image-enter {
+  animation: hero-image-enter 1000ms cubic-bezier(0.4, 0, 0.2, 1) 100ms both;
+}
+
+@keyframes reveal-intro {
+  from {
+    opacity: 0.82;
+    transform: translate3d(var(--reveal-x), var(--reveal-y), 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-image-enter {
+  from {
+    transform: translate3d(20px, 0, 0);
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -148,5 +238,24 @@
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+
+  .reveal[data-reveal-state="hidden"],
+  .reveal[data-reveal-stagger="true"][data-reveal-state="hidden"] > * {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+  }
+
+  .reveal[data-reveal-on-load="true"] {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-image-enter {
+    animation: none !important;
+    transform: none;
   }
 }

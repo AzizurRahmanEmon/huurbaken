@@ -2,6 +2,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Section } from "@/components/ui/section";
 import { Split } from "@/components/ui/split";
+import { Reveal } from "@/components/ui/reveal";
 import { Lede } from "@/components/ui/typography";
 import type { SiteContent } from "@/content/types";
 
@@ -45,7 +46,7 @@ export function HomeTeam({
             </dl>
           </div>
 
-          <div>
+          <Reveal as="div" stagger>
             {content.people.map((person) => (
               <article
                 key={person.name}
@@ -71,7 +72,7 @@ export function HomeTeam({
                 </div>
               </article>
             ))}
-          </div>
+          </Reveal>
         </Split>
       </Container>
     </Section>

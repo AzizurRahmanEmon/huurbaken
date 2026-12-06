@@ -9,7 +9,7 @@ import type { Locale, SiteContent } from "@/content/types";
 
 function FooterColumn({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <div>
+    <div className="min-w-0">
       <h2 className="mb-4 text-xs font-medium uppercase tracking-[0.16em] text-paper/62">
         {title}
       </h2>
@@ -21,7 +21,7 @@ function FooterColumn({ title, children }: { title: string; children: ReactNode 
 function FooterLink({ href, children }: { href: string; children: ReactNode }) {
   const external = href.startsWith("tel:") || href.startsWith("mailto:");
   const className =
-    "break-words no-underline hover:underline hover:decoration-brick-soft";
+    "break-words no-underline transition-[color,text-decoration-color] duration-200 hover:underline hover:decoration-brick-soft focus-visible:underline focus-visible:decoration-brick-soft";
 
   return (
     <li>
@@ -50,8 +50,8 @@ export function Footer({
 
   return (
     <footer className="bg-brick-deep pt-16 text-paper">
-      <Container className="grid gap-12 border-b border-paper/22 pb-12 md:grid-cols-[1fr_1.3fr] md:gap-20">
-        <div>
+      <Container className="grid gap-12 border-b border-paper/22 pb-12 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] md:gap-20">
+        <div className="min-w-0">
           <BrandMark tone="footer" className="h-auto w-10" />
           <p className="mt-[22px] font-serif text-[clamp(40px,6vw,64px)] font-medium leading-none tracking-[-0.02em]">
             {footer.title}
@@ -62,7 +62,7 @@ export function Footer({
 
         <nav
           aria-label={content.nav.footerLabel}
-          className="grid grid-cols-2 gap-x-6 gap-y-9 md:grid-cols-4"
+          className="grid min-w-0 grid-cols-2 gap-x-6 gap-y-9 xl:grid-cols-4"
         >
           <FooterColumn title={footer.contactTitle}>
             <FooterLink href={site.phoneHref}>{site.phone}</FooterLink>

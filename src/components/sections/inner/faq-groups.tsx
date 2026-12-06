@@ -1,6 +1,7 @@
 import { FaqList } from "@/components/ui/accordion";
 import { AsideLayout, AsideNav } from "@/components/ui/aside-layout";
 import { Eyebrow } from "@/components/ui/eyebrow";
+import { Reveal } from "@/components/ui/reveal";
 import { Section } from "@/components/ui/section";
 
 export function FaqGroups({
@@ -17,7 +18,7 @@ export function FaqGroups({
   groups: { id: string; title: string; items: { q: string; a: string }[] }[];
 }) {
   return (
-    <Section>
+    <Section reveal={false}>
       <AsideLayout
         aside={
           <>
@@ -37,17 +38,19 @@ export function FaqGroups({
         }
       >
         <div>
-          {groups.map((group) => (
-            <section
+          {groups.map((group, index) => (
+            <Reveal
+              as="section"
               key={group.id}
               id={group.id}
+              delay={Math.min(index, 4) * 70}
               className="scroll-mt-[calc(72px+32px)] [&+section]:mt-14"
             >
               <h2 className="mb-2 text-xs font-medium uppercase tracking-[0.16em] text-brick">
                 {group.title}
               </h2>
               <FaqList items={group.items} />
-            </section>
+            </Reveal>
           ))}
         </div>
       </AsideLayout>

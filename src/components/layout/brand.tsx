@@ -18,7 +18,7 @@ export function Brand({
       aria-label={label}
       className={
         className ??
-        "flex min-w-0 items-center gap-3 font-serif text-xl font-medium no-underline"
+        "flex min-w-0 items-center gap-3 font-serif text-xl font-medium no-underline transition-colors duration-200 hover:text-brick focus-visible:text-brick"
       }
     >
       <BrandMark />

@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/ui/reveal";
 
 export type TimelineStep = {
   title: string;
@@ -8,7 +9,7 @@ export type TimelineStep = {
 
 export function Timeline({ steps, className }: { steps: TimelineStep[]; className?: string }) {
   return (
-    <ol className={cn("grid gap-12", className)}>
+    <Reveal as="ol" stagger className={cn("grid gap-12", className)}>
       {steps.map((step, index) => (
         <li
           key={step.title}
@@ -47,6 +48,6 @@ export function Timeline({ steps, className }: { steps: TimelineStep[]; classNam
           </div>
         </li>
       ))}
-    </ol>
+    </Reveal>
   );
 }

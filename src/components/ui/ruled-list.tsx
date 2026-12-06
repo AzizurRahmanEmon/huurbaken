@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/ui/reveal";
 
 export function RuledList({
   items,
@@ -10,7 +11,7 @@ export function RuledList({
   className?: string;
 }) {
   return (
-    <ul className={cn("", className)}>
+    <Reveal as="ul" stagger className={cn("", className)}>
       {items.map((item) => (
         <li
           key={item.k}
@@ -25,6 +26,6 @@ export function RuledList({
           </span>
         </li>
       ))}
-    </ul>
+    </Reveal>
   );
 }

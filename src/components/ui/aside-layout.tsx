@@ -39,7 +39,7 @@ export function AsideNav({
         <a
           key={item.id}
           href={`#${item.id}`}
-          className="border-b border-line-strong py-3 text-[15px] text-muted no-underline transition-[color,padding-left] duration-300 ease-soft hover:pl-2 hover:text-brick"
+          className="border-b border-line-strong py-3 text-[15px] text-muted no-underline transition-[color,padding-left] duration-300 ease-soft hover:pl-2 hover:text-brick focus-visible:pl-2 focus-visible:text-brick"
         >
           {item.label}
         </a>

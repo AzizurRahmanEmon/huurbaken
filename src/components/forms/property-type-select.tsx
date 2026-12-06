@@ -146,7 +146,7 @@ export function PropertyTypeSelect({
                   }
                 }}
                 className={cn(
-                  "cursor-pointer px-[18px] py-3.5 text-base outline-none hover:bg-paper/10 focus:bg-paper/10",
+                  "cursor-pointer px-[18px] py-3.5 text-base outline-none transition-colors duration-200 hover:bg-paper/10 focus:bg-paper/10 focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-offset-[-2px] focus-visible:outline-paper/50",
                   isSelected ? "text-brick-soft" : "text-on-dark",
                 )}
               >

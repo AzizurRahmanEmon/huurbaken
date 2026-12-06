@@ -30,7 +30,7 @@ export function CtaLink({
       <Link
         href={href}
         className={cn(
-          "group mt-7 inline-flex items-center gap-3 border-b border-paper pb-1.5 text-paper no-underline transition-[gap] duration-[400ms] ease-soft hover:gap-[18px]",
+          "group mt-7 inline-flex items-center gap-3 border-b border-paper pb-1.5 text-paper no-underline transition-[gap] duration-[400ms] ease-soft hover:gap-[18px] focus-visible:gap-[18px]",
           className,
         )}
       >

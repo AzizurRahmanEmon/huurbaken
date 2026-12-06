@@ -1,5 +1,6 @@
 import { Container } from "@/components/ui/container";
 import { PageCard } from "@/components/ui/page-card";
+import { Reveal } from "@/components/ui/reveal";
 import { Section } from "@/components/ui/section";
 import { localizedHref } from "@/lib/locale";
 import type { Locale } from "@/content/types";
@@ -26,7 +27,7 @@ export function BuyingCards({
   return (
     <Section>
       <Container>
-        <div className="grid gap-10 md:grid-cols-2 md:gap-x-8 md:gap-y-14">
+        <Reveal as="div" stagger className="grid gap-10 md:grid-cols-2 md:gap-x-8 md:gap-y-14">
           {items.map((item) => (
             <PageCard
               key={item.n}
@@ -40,7 +41,7 @@ export function BuyingCards({
               {item.text}
             </PageCard>
           ))}
-        </div>
+        </Reveal>
 
         <p className="mt-8 max-w-[36em] text-[15px] text-muted">{note}</p>
       </Container>

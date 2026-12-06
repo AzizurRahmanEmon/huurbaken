@@ -17,7 +17,7 @@ export function LegalPage({
   sections: { id: string; title: string; paragraphs: string[] }[];
 }) {
   return (
-    <Section>
+    <Section reveal={false}>
       <AsideLayout
         legal
         aside={

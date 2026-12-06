@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/ui/reveal";
 
 const numerals = ["i", "ii", "iii", "iv", "v", "vi"];
 
@@ -10,7 +11,7 @@ export function OfferList({
   className?: string;
 }) {
   return (
-    <ol className={cn("", className)}>
+    <Reveal as="ol" stagger className={cn("", className)}>
       {items.map((item, index) => (
         <li
           key={item.k}
@@ -25,6 +26,6 @@ export function OfferList({
           </div>
         </li>
       ))}
-    </ol>
+    </Reveal>
   );
 }
